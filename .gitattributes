@@ -1,1 +1,2 @@
-*.ipynb -linguist-detectable
+*.ipynb linguist-documentation
+*.R linguist-language=R linguist-detectable
